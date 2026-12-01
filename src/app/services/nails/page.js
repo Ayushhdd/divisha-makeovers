@@ -162,7 +162,7 @@ Please share details, availability, and nail design options.`;
                 transition={{ duration: 0.6, ease: "easeOut" }}
                 className="overflow-hidden rounded-2xl border border-white/10 shadow-[0_30px_80px_rgba(0,0,0,0.55)]"
               >
-                {/* next/image is used -- priority for first two, others lazy by default */}
+                {/* Prioritize the first two photos and lazy-load the rest. */}
                 <Image
                   src={src}
                   alt="Nail Extension Design"
